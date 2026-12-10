@@ -1,5 +1,11 @@
 <div align="center">
 
+<!-- Red Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7F1D1D,991B1B,DC2626&height=200&section=header&text=Andreiiii&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Julius%20Andrei%20M.%20Minoncia&descAlignY=58&descSize=18" width="100%" alt="Header" />
+
+<!-- Typing Banner -->
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3200&pause=1200&color=991B1B&center=true&vCenter=true&width=800&height=45&lines=Welcome+to+my+GitHub+Portfolio!;ITE105+Web+Development+Portfolio;Data+Organization+%26+Information+Management" width="100%" alt="Typing Subtitle" />
+
 
 
 <br/>
