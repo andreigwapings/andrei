@@ -50,7 +50,7 @@ I love **dancing** , enjoy **playing games** , and like **meeting new people and
 
 | Task | Activity Title | Status |
 | :--- | :--- | :---: |
-|  Midterm Lab Task 1 | [TWO DIM]() | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
+|  Midterm Lab Task 1 | [TWO DIM](./twoDim) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
 |  Midterm Lab Task 2 | [THREE DIM](./threeDim.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
 |  Midterm Lab Task 3 | [JAVA METHODS](./javaMethods.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
 
