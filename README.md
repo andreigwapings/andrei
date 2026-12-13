@@ -50,9 +50,9 @@ I love **dancing** , enjoy **playing games** , and like **meeting new people and
 
 | Task | Activity Title | Status |
 | :--- | :--- | :---: |
-|  Midterm Lab Task 1 | [TWO DIMENSIONAL](./twoDim.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
-|  Midterm Lab Task 2 | [THREE DIMENSIONAL](./threeDim.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
-|  Midterm Lab Task 3 | [JAVA METHODS](./javaMethods.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
+|  Midterm Lab Task 1 | [TWO DIMENSIONAL](./twoDim.java.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
+|  Midterm Lab Task 2 | [THREE DIMENSIONAL](./threeDim.java.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
+|  Midterm Lab Task 3 | [JAVA METHODS](./javaMethods.java.java) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge&logo=checkmarx&logoColor=white) |
 
 ---
 
